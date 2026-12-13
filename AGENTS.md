@@ -13,10 +13,10 @@ replace the canonical coordination protocol.
    `first-party/applications/materializationTest/` and
    `tests/first_party/materializationTest/`.
 3. Read the canonical
-   [ai-workflow index](https://github.com/Tertalis/Tertalis/blob/integration/ai-workflow/index.txt)
+   [ai-workflow index](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/index.txt)
    and
-   [coordination protocol](https://github.com/Tertalis/Tertalis/blob/integration/ai-workflow/coordination-protocol.txt)
-   on the canonical `Tertalis/Tertalis` `integration` ref.
+   [coordination protocol](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/coordination-protocol.txt)
+   on the canonical `Tertalis/AI-Workflow` `integration` ref.
 4. Review the current Materialization Test STATE, handoff and inbox
    on that canonical ref. The copies inside this repository are
    historical snapshots and are NOT independent authoritative inboxes.
@@ -69,11 +69,11 @@ work; use exact Git SHAs in current integration reports.
 
 Every assistant, implementer, integrator, coordinator and design thread must
 read the current canonical ai-workflow instructions at
-[Tertalis/Tertalis integration](https://github.com/Tertalis/Tertalis/blob/integration/ai-workflow/index.txt)
+[Tertalis/AI-Workflow integration](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/index.txt)
 before working. This repository's `ai-workflow/index.txt` is only a local
 routing stub; its `integration` branch is the application's development
 branch, not a coordination authority. All operational inboxes, messages,
 workstream state and repository-location registry are maintained only in
-`Tertalis/Tertalis` on `integration`. Do not create a local inbox or rely
+`Tertalis/AI-Workflow` on `integration`. Do not create a local inbox or rely
 on copied historical mail. For other applications, consult Tertalis's
 canonical registry rather than recording their addresses here.
