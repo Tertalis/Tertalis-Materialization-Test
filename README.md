@@ -87,15 +87,16 @@ Read [AGENTS.md](AGENTS.md) before AI-assisted repository work.
 
 ## Shared AI coordination
 
-This repository participates in the **same cooperative Tertalis
-development workflow** as the platform and other applications.
-It has no independent authoritative coordination inbox.
-During the file-based transition, the canonical coordination
-ref remains `integration` in
-[EnterTheNameHere/Turnix](https://github.com/Tertalis/Tertalis/tree/integration).
-The copied `ai-workflow/` here is a snapshot, not a new
-active inbox; consult the canonical protocol and workstream
-state before taking ownership of any work.
+This repository participates in the shared Tertalis development coordination
+system. The sole canonical protocol, inbox and workstream state reside in
+[Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Local `ai-workflow/` files are routing stubs, not operational records.
+Consult the canonical index and protocol before claiming ownership or
+making coordinated changes.
+
+The clone command above checks out the default `main` snapshot. For ordinary
+authorized development, clone with `--branch integration` instead.
+Modification of `main` requires explicit user authorization.
 
 Integration of newer Tertalis revisions is explicit and
 must succeed before this application's accepted platform
