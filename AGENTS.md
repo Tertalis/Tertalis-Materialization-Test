@@ -1,5 +1,16 @@
 # AI development entry point — Materialization Test
 
+## Current development routing (independent of this source revision)
+
+`main` is the world-facing snapshot, not the default development branch.
+Use `integration` for ordinary authorized development. Do not implement on
+`main` merely because it is the GitHub default branch.
+The sole shared coordination authority is [Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Read its current index and protocol explicitly before acting; obey its current
+cutover status. Local historical coordination records and old freeze/routing
+instructions are not operational authority. The remaining setup and source
+instructions below describe this checkout, not the latest development revision.
+
 This repository contains the Materialization Test AppPack alongside
 a pinned Tertalis platform snapshot. Use the same setup commands
 as human contributors. This file is navigation only and does not
@@ -13,10 +24,10 @@ replace the canonical coordination protocol.
    `first-party/applications/materializationTest/` and
    `tests/first_party/materializationTest/`.
 3. Read the canonical
-   [ai-workflow index](https://github.com/EnterTheNameHere/Turnix/blob/actant-integration/ai-workflow/index.txt)
+   [ai-workflow index](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/index.txt)
    and
-   [coordination protocol](https://github.com/EnterTheNameHere/Turnix/blob/actant-integration/ai-workflow/coordination-protocol.txt)
-   on the `actant-integration` ref.
+   [coordination protocol](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/coordination-protocol.txt)
+   on the `Tertalis/AI-Workflow` `integration` ref.
 4. Review the current Materialization Test STATE, handoff and inbox
    on that canonical ref. The copies inside this repository are
    historical snapshots and are NOT independent authoritative inboxes.
